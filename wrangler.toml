@@ -12,3 +12,4 @@ workers_dev = true
 # [vars]
 # BEIAN = "Example footer HTML"
 # deploy check.niuwa.ccwu.cc
+# redeploy
